@@ -15,3 +15,6 @@ Mount Sage routes into your routes file:
 
 Import Sage styles in app/assets/stylesheets/application.scss:
 `@import "sage";`
+
+# Creating elements, components, modules
+See [Generating new items](https://github.com/Kajabi/sage/wiki/Generating-new-items)
