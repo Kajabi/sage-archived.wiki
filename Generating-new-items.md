@@ -1,4 +1,3 @@
-# Generators
 Built into the Sage Design System is the ability to generate and link the pieces of code that make up the system.
 
 ## Generate a Token
