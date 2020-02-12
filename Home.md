@@ -33,7 +33,7 @@ All System components are prefixed with the `sage-` prefix. For example a card c
 ## How it is changed
 All UX Developers are encouraged to contribute to Sage but to do so with care and with the collaboration of both other UX Developers and The Product Designers.
 
-The number one question that should be asked before adding a new component to the system is if there is an existing component that could be utilized to achieve the desired outcome. No components should be added without the explicit request and or buy in of the Product Design team.
+**The number one question that should be asked before adding a new component to the system is if there is an existing component that could be utilized to achieve the desired outcome.** No components should be added without the explicit request and or buy in of the Product Design team.
 
 The code review process to contribute to Sage is as thorough if not more thorough as it is to get code into Kajabi-products main repo. This is because components must fight to be included. By design the system should be streamlined to make the overall feel of the application consistent and easy to use.
 
