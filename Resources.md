@@ -2,8 +2,10 @@
 - [Inter](https://github.com/rsms/inter) - Sage system font
 
 # References
+- [Atomic Design](https://atomicdesign.bradfrost.com/table-of-contents/)
+- [Pattern Lab](https://patternlab.io/)
 - [Shopify Polaris](https://polaris.shopify.com)
 - [IBM Polaris](https://www.carbondesignsystem.com/)
 - [US Web Design System](https://designsystem.digital.gov)
-- [Atomic Design](https://atomicdesign.bradfrost.com/table-of-contents/)
-- [Pattern Lab](https://patternlab.io/)
+- [Mailchimp Pattern Lab](https://ux.mailchimp.com/patterns/color)
+
