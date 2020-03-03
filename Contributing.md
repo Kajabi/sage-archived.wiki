@@ -54,3 +54,9 @@ rails generate sage_page <MY_PAGE_NAME>
 All Changes made to the Sage Design System will be reflected as you work and should not be merged until they have been reviewed by another member of the UX Development team.
 
 To keep code moving in the system it is key that every member of the team prioritizes reviewing code as much as the prioritize creating code. It is a goal of the team that reviews be completed within a day or two of when it is requested. 
+
+### Versioning
+
+Once changes are final the version number should be bumped. This file can be found in: **lib/sage/version.rb**
+
+The last step is to head over to https://github.com/Kajabi/sage/wiki/Changelog and document the changes to the system.
