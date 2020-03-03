@@ -1,5 +1,5 @@
 **Getting Started**
 
-### Guidelines
+**Guidelines**
 
-### Updates
+**Updates**
