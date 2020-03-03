@@ -3,7 +3,7 @@
 * Introduction
 * Setup
 * Installation
-
+* Contributing
 
 **Guidelines**
 
