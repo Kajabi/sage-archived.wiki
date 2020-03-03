@@ -1,7 +1,7 @@
 **Getting Started**
 * [Welcome](https://github.com/Kajabi/sage/wiki)
 * [Introduction](https://github.com/Kajabi/sage/wiki/Introduction)
-* Setup
+* [Setup](https://github.com/Kajabi/sage/wiki/Setup)
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 
