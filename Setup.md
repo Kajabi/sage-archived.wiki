@@ -17,9 +17,4 @@ Afterwards, run the development rails environment and turn on live reloading wit
 ```
 npm start
 ```
-### Start Server
-To run the Sage Design System you need to cd into the `test/dummy` folder and run:
-```
-$ rails s
-```
 
