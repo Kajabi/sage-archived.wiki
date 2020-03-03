@@ -1,6 +1,6 @@
 **Getting Started**
-Welcome
-Introduction
+* Welcome
+* Introduction
 
 
 **Guidelines**
