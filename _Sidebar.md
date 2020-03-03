@@ -6,6 +6,10 @@
 * Contributing
 
 **Guidelines**
+* Code Conventions
+* Accessibility
+* Browser support
+* Product language
 
 **Updates**
 * Changelog
