@@ -1,5 +1,3 @@
-# Changelog
-
 ## 0.4.1
 
 Tokens and elements have been updated to match revised designs.
