@@ -13,6 +13,8 @@ rails generate sage_token <MY_TOKEN_NAME>
 
 ### Elements
 
+Elements are the basic building blocks of the system. These pieces of UI can be used independently or combined to create more complex items called objects. 
+
 **Generate an Element**
 ```
 rails generate sage_element <MY_ELEMENT_NAME>
