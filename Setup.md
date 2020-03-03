@@ -1,7 +1,7 @@
 ### Get Code
 Clone the repo to create a local version on your system.
 ```
-$ git clone https://github.com/libgit2/libgit2
+$ git clone https://github.com/Kajabi/sage.git
 ```
 ```
 $ bundle
