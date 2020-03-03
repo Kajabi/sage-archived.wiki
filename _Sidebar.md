@@ -9,4 +9,4 @@
 
 **Updates**
 * Changelog
-* Component Status
+* Code Status
