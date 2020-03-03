@@ -14,3 +14,5 @@
 **Updates**
 * Changelog
 * Code Status
+* Resources
+
