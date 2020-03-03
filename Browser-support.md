@@ -1,3 +1,5 @@
+### The Goal
+
 We do our best to support as many of our customers as possible because we know that they come from all walks of life and a large variety of different areas across the world. With core functionality we do our best to ensure that there are no critical roadblocks for users of all browsers. With that said we use the following guidelines to determine what browsers we officially support and what we do our best to accommodate.
 
 ### Desktop Browsers
