@@ -1,4 +1,4 @@
-### Including Gem
+### Include Gem
 
 Add this line to your application's Gemfile:
 ```
