@@ -1,6 +1,5 @@
 ### Getting Started
 
-
 ### Guidelines
 
 ### Updates
