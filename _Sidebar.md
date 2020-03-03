@@ -13,6 +13,6 @@
 
 **Updates**
 * [Changelog](https://github.com/Kajabi/sage/wiki/Changelog)
-* Code Status
+* Code status
 * [Resources](https://github.com/Kajabi/sage/wiki/Resources)
 
