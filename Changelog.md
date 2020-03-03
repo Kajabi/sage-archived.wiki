@@ -1,0 +1,115 @@
+# Changelog
+
+## 0.4.1
+
+Tokens and elements have been updated to match revised designs.
+
+### Added
+
+* Autoprefixer added to build process
+* Smooth scrolling anchor links \(for browsers that support `scroll-behavior: smooth`\)
+* Added new `xxl-min` breakpoint for extra-extra-large screens `> 1440px`
+* Added 2 `sage-container` sizes:
+  *  `xs`: `760px`
+  * `lg`: `1440px`
+* New grid classes based on breakpoints:
+  * `.sage--col-<column number>` is now deprecated in favor of the following:
+    * `.sage-col--md-<column number>` for the `768px` "medium" breakpoint \(default\)
+    * `.sage-col--sm-<column number>` for the `545px` "small" breakpoint
+    * `.sage-col--lg-<column number>` for the `992px` "large" breakpoint
+
+### Removed
+
+* `xmp` elements in code block examples
+
+### Updated
+
+* Font files locally hosted
+* Color palette matched to revised hex values
+* Typography
+  * Font sizes, line-heights, and letter-spacing matched to spec
+  * Documentation spec readout in table format
+* Underscores displayed in element/component/module names hidden in documentation
+* Button updates:
+  * Primary, secondary, and default styles revised
+  * `:hover`, `:focus` and `:active`  states
+* Checkboxes, radio buttons, and switches:
+  * `:hover`, `:focus`, and `:active` states
+* Various updates to documentation examples and descriptions
+
+## 0.3.1
+
+Added some key components and also built out the way the system handles helper classes
+
+### Added
+
+* Tabs Component
+* Form Section Component
+* Added helper links to the side of each page to quickly jump to the section of the page that you are looking for
+* Added A generator to be able to automatically add helper classes to the system
+
+## 0.2.2
+
+Minor change to the way that images are handled in the system.
+
+### Added
+
+* Support for panel image max width
+
+### Removed
+
+* White background callout in reset
+* Global image max width removed and should be applied at the component level
+
+## 0.2.1
+
+This version of Sage is all about developer productivity. We have added a number of generators that make contributing to Sage fast and uniform
+
+### Added
+
+* Generate Token: `rails g sage_token TOKEN_NAME`
+* Generate Element: `rails g sage_element ELEMENT_NAME`
+* Generate Component: `rails g sage_component COMPONENT_NAME`
+* Generate Module: `rails g sage_module MODULE_NAME`
+* Generate Page: `rails g sage_page PAGE_NAME`
+* Sage Icon Font
+* Responsive Toggle For Sidebar
+
+## 0.1.1
+
+First version of Sage with the final branding and color scheme. Moving forward changes will be more adding to the system and less changing the core tokens. 
+
+### Added
+
+* Panel Component
+* Ability to preview elements and components in different window
+* Links to Github and Changelog
+* New Sage Branding
+
+### Updated
+
+* Moved Assistant to the top of page
+* Changed both stage and sidebar to be light grey color
+* Updated all colors in the system
+* Removed 4 shades of color from each of the different colors
+
+## 0.0.1
+
+The Initial release of the Sage Design System. This is just the groundwork being set to ensure that we have solid foundations to the system. 
+
+### Added
+
+* Basic Code Conventions
+* Basic Accessibility 
+* Browser Support
+* Basic Product Language
+* Tokens
+* Colors
+* Typography 
+* Containers
+* Grid
+* Basic Buttons
+* Messages
+* Basic Layout Modules
+
+
