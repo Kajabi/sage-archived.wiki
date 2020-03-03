@@ -18,6 +18,8 @@ We do our best to support as many of our customers as possible because we know t
 
 **Samsung Internet** ( latest two releases for Android )
 
+### Expectations
+
 It is not a requirement that a experience looks and behaves identically across all supported browsers. Because the technology supported by browsers can vary, it is expected that websites will render differently for different browsers, as well as for different releases of the same browser. For example, support for the CSS Grid specification can vary between full support, partial support, or no support between a browser's releases.
 
 A the UI must offer a comparable user experience across all supported browsers. To this end, you are encouraged to practice progressive enhancement, a development approach that ensures basic functionality is compatible with all browsers before more advanced functionality is added in.
