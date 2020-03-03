@@ -6,13 +6,13 @@
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 
 **Guidelines**
-* Code Conventions
-* Accessibility
-* Browser support
-* Product language
+* [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
+* [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
+* [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
+* [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 
 **Updates**
-* Changelog
+* [Changelog](https://github.com/Kajabi/sage/wiki/Changelog)
 * Code Status
-* Resources
+* [Resources](https://github.com/Kajabi/sage/wiki/Resources)
 
