@@ -1,4 +1,5 @@
-# Installation
+### Including the Gem
+
 Add this line to your application's Gemfile:
 
 `gem 'sage', git: 'https://github.com/Kajabi/sage.git'`
