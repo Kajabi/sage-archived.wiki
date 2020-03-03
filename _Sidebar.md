@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/Kajabi/sage/wiki/Introduction)
 * Setup
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
-* Contributing
+* [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 
 **Guidelines**
 * Code Conventions
