@@ -21,7 +21,7 @@ Mount Sage routes into your routes file:
 mount Sage::Engine => "/sage"
 ```
 
-Include Assets
+### Include Assets
 Add these lines to your asset initializer: **config/initializers/assets.rb**
 ```
 # Sage Design System Styles
