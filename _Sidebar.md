@@ -8,4 +8,5 @@
 **Guidelines**
 
 **Updates**
-Changelog
+* Changelog
+* Component Status
