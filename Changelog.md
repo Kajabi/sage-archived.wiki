@@ -1,3 +1,34 @@
+# Sage release notes
+
+## 0.5.1
+
+Browsersync, Stylelint, and our revamped documentation structure is now up and running!
+
+### Added
+
+-  Code Status table added, displaying overview of Element and Object completion
+-  [Browsersync](https://browsersync.io/) configuration: live reloading for changes to markup, styles, and JavaScript
+-  [Stylelint](https://stylelint.io/) configuration and linting. Linting is performed sitewide during server startup, and updated in-editor as changes are made.
+-  `z-index` design token
+-  Loader and spinner elements
+
+### Removed
+
+-  Guidelines documentation moved to [Sage Github wiki](https://github.com/Kajabi/sage/wiki) 
+
+### Updated
+
+*  Sidebar menu structure revised to display expanded items in current grouping — child links in other groups are hidden from view
+*  "Components" and "Modules" are now renamed to a singular group as "Objects"
+*  Quick Links structure and styling overhauled
+*  "Introduction" link added to sidebar
+*  Grid updated with fallback style for `.sage-col` class
+*  Various accessibility and HTML validation additions and fixes
+*  Sidebar menu on mobile displays above page, no longer pushes content aside
+ 
+
+***
+
 ## 0.4.1
 
 Tokens and elements have been updated to match revised designs.
@@ -35,6 +66,8 @@ Tokens and elements have been updated to match revised designs.
   * `:hover`, `:focus`, and `:active` states
 * Various updates to documentation examples and descriptions
 
+***
+
 ## 0.3.1
 
 Added some key components and also built out the way the system handles helper classes
@@ -45,6 +78,8 @@ Added some key components and also built out the way the system handles helper c
 * Form Section Component
 * Added helper links to the side of each page to quickly jump to the section of the page that you are looking for
 * Added A generator to be able to automatically add helper classes to the system
+
+***
 
 ## 0.2.2
 
@@ -59,6 +94,8 @@ Minor change to the way that images are handled in the system.
 * White background callout in reset
 * Global image max width removed and should be applied at the component level
 
+***
+
 ## 0.2.1
 
 This version of Sage is all about developer productivity. We have added a number of generators that make contributing to Sage fast and uniform
@@ -72,6 +109,8 @@ This version of Sage is all about developer productivity. We have added a number
 * Generate Page: `rails g sage_page PAGE_NAME`
 * Sage Icon Font
 * Responsive Toggle For Sidebar
+
+***
 
 ## 0.1.1
 
@@ -91,6 +130,8 @@ First version of Sage with the final branding and color scheme. Moving forward c
 * Updated all colors in the system
 * Removed 4 shades of color from each of the different colors
 
+***
+
 ## 0.0.1
 
 The Initial release of the Sage Design System. This is just the groundwork being set to ensure that we have solid foundations to the system. 
@@ -109,5 +150,3 @@ The Initial release of the Sage Design System. This is just the groundwork being
 * Basic Buttons
 * Messages
 * Basic Layout Modules
-
-
