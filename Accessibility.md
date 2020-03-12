@@ -16,4 +16,4 @@ HTML elements communicate to the browser what kind of content they contain and h
 
 ### Validating
 
-The Design System is only the foundation for accessible application development. We recommend that you review the accessibility of your applications before release and ensure that it meets the WCAG Standard at the AA Level.
+The Design System is only the foundation for accessible application development. We recommend that you review the accessibility of your applications before release and ensure that it meets the [WCAG Standard at the AA Level](https://www.w3.org/WAI/standards-guidelines/wcag/).
