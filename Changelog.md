@@ -1,6 +1,11 @@
 # Sage release notes
 
-## 0.5.1
+## 0.6.1 (Upcoming)
+
+### Updated
+* JS Load Path
+
+## 0.5.1 (Current)
 
 Browsersync, Stylelint, and our revamped documentation structure is now up and running!
 
