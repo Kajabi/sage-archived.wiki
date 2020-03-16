@@ -10,6 +10,7 @@
 
 ### Updated
 * JS Load Path
+* Styled text form inputs with floating labels
 
 ## 0.5.1 (Current)
 
