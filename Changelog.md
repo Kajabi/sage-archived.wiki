@@ -2,6 +2,12 @@
 
 ## 0.6.1 (Upcoming)
 
+### Added
+* Live Avatar object
+* Live User Control object (WIP)
+* Live Active Microphone icon object (WIP)
+* Live Profile Card object (WIP)
+
 ### Updated
 * JS Load Path
 
