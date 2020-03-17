@@ -7,6 +7,7 @@
 * Live User Control object (WIP)
 * Live Active Microphone icon object (WIP)
 * Live Profile Card object (WIP)
+* Tooltips
 
 ### Updated
 * JS Load Path
