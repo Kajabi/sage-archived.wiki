@@ -10,6 +10,7 @@
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
+* [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
 
 **Updates**
 * [Changelog](https://github.com/Kajabi/sage/wiki/Changelog)
