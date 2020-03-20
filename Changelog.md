@@ -12,6 +12,8 @@
 ### Updated
 * JS Load Path
 * Styled text form inputs with floating labels
+* Type system (WIP)
+* Icons (WIP)
 
 ## 0.5.1 (Current)
 
