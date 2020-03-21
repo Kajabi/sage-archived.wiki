@@ -5,18 +5,19 @@
 ### Added
 * Live Avatar object
 * Live User Control object (WIP)
-* Live Active Microphone icon object (WIP)
+* Live Active Microphone icon object (WIP) 🎤 
 * Live Profile Card object (WIP)
 * Tooltips 💬 
 * Text area styling (WIP)
+* Added switch error states (WIP) ❌ 
 
-### Updated
-* JS Load Path
+### Updated/Fixed
+* JS Load Path 
 * Styled text form inputs with floating labels
-* Type system (WIP)
-* Icons (WIP)
-* Code examples that overflow the width of the container apply a gradient fade
-* Revised switch focus state outline and added error styles (WIP)
+* Type system (WIP) 🔠 
+* Icons (WIP) ✏️ 
+* Code examples that overflow the width of the container apply a gradient fade 💇‍♂ 
+* Fixed switch focus state outline (WIP)
 
 
 ## 0.5.1 (Current)
