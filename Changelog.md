@@ -18,6 +18,8 @@
 * Icons (WIP) ✏️ 
 * Code examples that overflow the width of the container apply a gradient fade 💇‍♂ 
 * Fixed switch focus state outline (WIP)
+* Added in gems as dependencies so no need to reference in parent apps. 
+* Moved Precompile of assets into gem 
 
 
 ## 0.5.1 (Current)
