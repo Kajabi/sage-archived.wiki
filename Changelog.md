@@ -9,7 +9,7 @@
 * Live Profile Card object (WIP)
 * Tooltips 💬 
 * Text area styling (WIP)
-* Added switch error states (WIP) ❌ 
+* Added switch error states
 
 ### Updated/Fixed
 * JS Load Path 
