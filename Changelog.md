@@ -1,6 +1,8 @@
 # Sage release notes
 
-## 0.6.1 (Upcoming)
+## 0.7.1 (Upcoming)
+
+## 0.6.1 (Current)
 
 ### Added
 * Live Avatar object
@@ -22,7 +24,7 @@
 * Moved Precompile of assets into gem 
 
 
-## 0.5.1 (Current)
+## 0.5.1
 
 Browsersync, Stylelint, and our revamped documentation structure is now up and running!
 
