@@ -1,25 +1,25 @@
 # Sage release notes
 
 ## 0.7.1 (Upcoming)
+* Live User Control object (WIP)
+* Live Active Microphone icon object (WIP) 🎤 
+* Live Profile Card object (WIP)
+* Text area styling (WIP)
 
 ## 0.6.1 (Current)
 
 ### Added
 * Live Avatar object
-* Live User Control object (WIP)
-* Live Active Microphone icon object (WIP) 🎤 
-* Live Profile Card object (WIP)
 * Tooltips 💬 
-* Text area styling (WIP)
 * Added switch error states
 
 ### Updated/Fixed
 * JS Load Path 
 * Styled text form inputs with floating labels
-* Type system (WIP) 🔠 
-* Icons (WIP) ✏️ 
+* Type system 🔠 
+* Icons ✏️ 
 * Code examples that overflow the width of the container apply a gradient fade 💇‍♂ 
-* Fixed switch focus state outline (WIP)
+* Fixed switch focus state outline
 * Added in gems as dependencies so no need to reference in parent apps. 
 * Moved Precompile of assets into gem 
 
