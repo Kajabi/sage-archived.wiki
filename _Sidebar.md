@@ -12,6 +12,7 @@
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 * [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage/wiki/Understanding-and-Maintaining-Type-Specs)
 * [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
+* [Updating Version Number and Integrating in Sage](https://github.com/Kajabi/sage/wiki/Updating-Sage-Version-and-Integrate-in-Kajabi)
 
 **Updates**
 * [Changelog](https://github.com/Kajabi/sage/wiki/Changelog)
