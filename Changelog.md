@@ -3,8 +3,8 @@
 ## 0.7.1 (Upcoming)
 
 ### Added
-* Live User Control object (WIP)
-* Live Profile Card object (WIP)
+* Live User Control object
+* Live Profile Card object
 * Text area styling (WIP)
 
 ### Updated/Fixed
