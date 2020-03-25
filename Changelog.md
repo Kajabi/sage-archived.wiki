@@ -1,15 +1,22 @@
 # Sage release notes
 
 ## 0.7.1 (Upcoming)
+
+### Added
 * Live User Control object (WIP)
-* Live Active Microphone icon object (WIP) 🎤 
 * Live Profile Card object (WIP)
 * Text area styling (WIP)
+
+### Updated/Fixed
+* Live Active Microphone adjustments
+* Live Avatar object adjustments
+* Type spec implementation fixed throughout the repo 
 
 ## 0.6.1 (Current)
 
 ### Added
 * Live Avatar object
+* Live Active Microphone icon object 🎤 
 * Tooltips 💬 
 * Added switch error states
 
