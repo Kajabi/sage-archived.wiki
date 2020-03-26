@@ -1,5 +1,5 @@
 ## Sharing local in-progress work
-When working with a distributed team, it can be difficult to share in-progress work with colleagues in different locations. For example, a new feature or a change you don't yet want to commit to your PR. If a screenshot or screen recording won't suffice, and full in-browser interactivity is needed, we can use [ngrok](https://ngrok.com/). ngrok works as a tunnel, allowing your local machine to be accessible to devices outside your internal network.
+When working with a distributed team, it can be difficult to share in-progress work with colleagues in different locations—for example, a new feature or change that you don't yet want to commit to a PR. If a screenshot or screen recording won't suffice, and full in-browser interactivity is needed, we can use [ngrok](https://ngrok.com/). ngrok works as a tunnel, allowing your local machine to be accessible to devices outside your internal network.
 
 Detailed instructions are provided on the [ngrok download page](https://ngrok.com/download), but a quick overview is below:
 
