@@ -16,6 +16,10 @@ TBD
 * Live Avatar object adjustments
 * Type spec implementation fixed throughout the repo 
 * Added white to color palette
+* Viewport meta tag added
+* Corrected broken variable reference in textarea styles
+* Refactored `rem` values to use conversion function (WIP)
+* Refactored tooltip styles and variable naming (WIP)
 
 ## 0.6.1
 
