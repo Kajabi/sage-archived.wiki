@@ -1,6 +1,10 @@
 # Sage release notes
 
-## 0.7.1 (Upcoming)
+## 0.8.1 (Upcoming)
+
+TBD
+
+## 0.7.1 (Current)
 
 ### Added
 * Live User Control object
@@ -12,7 +16,7 @@
 * Live Avatar object adjustments
 * Type spec implementation fixed throughout the repo 
 
-## 0.6.1 (Current)
+## 0.6.1
 
 ### Added
 * Live Avatar object
