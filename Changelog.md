@@ -18,8 +18,8 @@ TBD
 * Added white to color palette
 * Viewport meta tag added
 * Corrected broken variable reference in textarea styles
-* Refactored `rem` values to use conversion function (WIP)
-* Refactored tooltip styles and variable naming (WIP)
+* Refactored `rem` values to use conversion function
+* Refactored tooltip styles and variable naming
 
 ## 0.6.1
 
