@@ -5,7 +5,7 @@
 ### Added
 * Live User Control object
 * Live Profile Card object
-* Text area styling (WIP)
+* Text area styles
 
 ### Updated/Fixed
 * Live Active Microphone adjustments
