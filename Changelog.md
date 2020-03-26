@@ -15,6 +15,7 @@ TBD
 * Live Active Microphone adjustments
 * Live Avatar object adjustments
 * Type spec implementation fixed throughout the repo 
+* Added white to color palette
 
 ## 0.6.1
 
