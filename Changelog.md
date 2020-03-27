@@ -2,7 +2,11 @@
 
 ## 0.8.1 (Upcoming)
 
+### Added
 TBD
+
+### Updated/Fixed
+* Mobile styles for input fields and textareas
 
 ## 0.7.1 (Current)
 
