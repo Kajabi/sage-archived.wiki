@@ -1,5 +1,6 @@
 In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate naming conventions. This allows our HTML to be readable without the need to reference other dependent files to understand they're interconnected. Additionally it allows us to change layout and appearance within HTML without needing to update tests or JS bindings, keeping our diffs small.
 
+--- | --- | ---
 **CSS** | Reference with HTML classes | `.sage-btn`
 **JS** | Bound to data attr prepended by `data-js-...` | `[data-js-datepicker="data"]`
 **Tests** | References data attr prepended by `data-test-...` | `[data-test-datepicker="id"]`
