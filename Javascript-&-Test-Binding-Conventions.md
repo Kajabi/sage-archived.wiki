@@ -6,7 +6,7 @@ Type | Description | Example Selector
 **Javascript** | Bound with a data attribute prepended by `data-js-...` | `[data-js-datepicker="data"]`
 **Test Suite** | Reference data attributes prepended by `data-test-...` | `[data-test-datepicker="id"]`
 
-_Note:_ Data attribute values are optional and used to pass additional info or a unique identifer_
+_Note:_ Data attribute values are optional and used to pass additional info or a unique identifer.
 
 
 ---------
