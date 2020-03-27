@@ -6,7 +6,9 @@
 TBD
 
 ### Updated/Fixed
-* Mobile styles for input fields and textareas
+* Updated Code Status view
+* Mobile style fixes for input fields and textareas
+* Mobile style fixes for radio buttons and switches
 
 ## 0.7.1 (Current)
 
