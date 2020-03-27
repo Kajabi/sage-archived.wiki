@@ -3,8 +3,8 @@ In order to maintain separation of concerns in our views between JS, CSS, and ou
 Type | Description | Example Selector
 --- | --- | ---
 **CSS** | Reference with HTML classes | `.sage-btn`
-**Javascript** | Bound with a data attribute prepended by `data-js-...` | `[data-js-datepicker="data to be passed"]`
-**Test Suite** | Reference data attributes prepended by `data-test-...` | `[data-test-datepicker="unique id if necessary"]`
+**Javascript** | Bound with a data attribute prepended by `data-js-...` | `[data-js-datepicker="data"]`
+**Test Suite** | Reference data attributes prepended by `data-test-...` | `[data-test-datepicker="unique id"]`
 
 
 
