@@ -4,7 +4,7 @@ Type | Description | Example Selector
 --- | --- | ---
 **CSS** | Reference with HTML classes | `.sage-btn`
 **JS** | Bound to data attr prepended by `data-js-...` | `[data-js-datepicker="data"]`
-**Tests** | Reference data attr prepended by `data-test-...` | `[data-test-datepicker="id"]`
+**Tests** | References data attr prepended by `data-test-...` | `[data-test-datepicker="id"]`
 
 _Note:_ Data attribute values are optional and used to pass additional info or a unique identifer.
 
