@@ -7,6 +7,7 @@
 
 **Guidelines**
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
+* [JS & Test Binding Conventions](https://github.com/Kajabi/sage/wiki/Javascript-&-Test-Binding-Conventions)
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
