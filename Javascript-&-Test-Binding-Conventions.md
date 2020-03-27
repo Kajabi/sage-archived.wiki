@@ -1,4 +1,4 @@
-In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate naming conventions. This convention allows our HTML to be readable without the need to reference other dependent files to understand they're interconnected. Additionally it allows us to change layout and appearance within HTML without needing to update tests or JS bindings, keeping our diffs small.
+In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate naming conventions. This allows our HTML to be readable without the need to reference other dependent files to understand they're interconnected. Additionally it allows us to change layout and appearance within HTML without needing to update tests or JS bindings, keeping our diffs small.
 
 Type | Description | Example Selector
 --- | --- | ---
