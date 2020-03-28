@@ -1,4 +1,4 @@
-In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate naming conventions.
+In order to maintain separation of concerns in our views between JS, CSS, and our test suite, we use separate selector conventions.
 
 This allows our HTML to be readable without the need to reference other dependent files to understand how they're interconnected. Additionally it allows us to change layout and appearance within HTML without needing to update tests or JS bindings, keeping our diffs small.
 
