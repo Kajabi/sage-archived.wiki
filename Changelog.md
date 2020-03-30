@@ -3,7 +3,7 @@
 ## 0.8.1 (Upcoming)
 
 ### Added
-TBD
+* Labels
 
 ### Updated/Fixed
 * Updated Code Status view
