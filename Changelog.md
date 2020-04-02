@@ -3,8 +3,9 @@
 ## 0.8.1 (Upcoming)
 
 ### Added
-* Labels
-* Cards
+* Labels Object
+* Card Object
+* Description Element
 
 ### Updated/Fixed
 * Updated Code Status view
