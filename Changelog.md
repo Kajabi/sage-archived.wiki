@@ -4,6 +4,7 @@
 
 ### Added
 * Labels
+* Card 
 
 ### Updated/Fixed
 * Updated Code Status view
