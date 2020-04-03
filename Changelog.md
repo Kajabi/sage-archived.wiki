@@ -11,6 +11,8 @@
 * Updated Code Status view
 * Mobile style fixes for input fields and textareas
 * Mobile style fixes for radio buttons and switches
+* Updated node dependencies
+* Revised button sizing to match updated input field styling
 
 ## 0.7.1 (Current)
 
