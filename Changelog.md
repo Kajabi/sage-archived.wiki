@@ -6,6 +6,7 @@
 * Labels Object
 * Card Object
 * Description Element
+* Live stream header, footer, wrapper, and video grid
 
 ### Updated/Fixed
 * Updated Code Status view
@@ -15,7 +16,7 @@
 * Updated node dependencies
 * Revised styles applied to input fields and textareas
 * Revised button sizing to match updated input field and textarea styling
-
+* Bug fix to live option menu (WIP)
 
 ## 0.7.1 (Current)
 
