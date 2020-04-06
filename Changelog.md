@@ -1,6 +1,8 @@
 # Sage release notes
 
-## 0.8.1 (Upcoming)
+## 0.9.1 (Upcoming)
+
+## 0.8.1 (Current)
 
 ### Added
 * Labels Object
@@ -18,7 +20,7 @@
 * Revised button sizing to match updated input field and textarea styling
 * Bug fix to live option menu
 
-## 0.7.1 (Current)
+## 0.7.1
 
 ### Added
 * Live User Control object
