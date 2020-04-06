@@ -16,7 +16,7 @@
 * Updated node dependencies
 * Revised styles applied to input fields and textareas
 * Revised button sizing to match updated input field and textarea styling
-* Bug fix to live option menu (WIP)
+* Bug fix to live option menu
 
 ## 0.7.1 (Current)
 
