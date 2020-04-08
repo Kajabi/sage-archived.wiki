@@ -1,6 +1,6 @@
 # Sage release notes
 
-## 0.8.2 (Upcoming)
+## 0.9.0 (Upcoming)
 
 ### Added
 * Revised JS structure for modules
