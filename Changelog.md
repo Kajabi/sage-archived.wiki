@@ -4,6 +4,7 @@
 
 ### Added
 * Revised JS structure for modules
+* Page Heading Object
 
 ### Updated/Fixed
 * Changed the font size of the description title
