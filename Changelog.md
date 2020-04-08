@@ -2,6 +2,10 @@
 
 ## 0.9.1 (Upcoming)
 
+### Updated/Fixed
+* Changed the font size of the description title
+* Changed the Form Section To an h3 vs h4
+
 ## 0.8.1 (Current)
 
 ### Added
