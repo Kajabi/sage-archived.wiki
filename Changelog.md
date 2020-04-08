@@ -24,7 +24,7 @@
 * Revised styles applied to input fields and textareas
 * Revised button sizing to match updated input field and textarea styling
 * Bug fix to live option menu
-* Refactor sidebar and overlay JS as modules
+* Refactor sidebar and overlay JS modules
 
 ## 0.7.1
 
