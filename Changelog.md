@@ -2,9 +2,14 @@
 
 ## 0.8.2 (Upcoming)
 
+### Added
+* Revised JS structure for modules
+
 ### Updated/Fixed
 * Changed the font size of the description title
 * Changed the Form Section To an h3 vs h4
+* Bug fix to live option menu
+* Refactor sidebar and overlay JS modules
 
 ## 0.8.1 (Current)
 
@@ -13,7 +18,6 @@
 * Card Object
 * Description Element
 * Live stream header, footer, wrapper, and video grid
-* Revised JS structure for modules
 
 ### Updated/Fixed
 * Updated Code Status view
@@ -23,8 +27,6 @@
 * Updated node dependencies
 * Revised styles applied to input fields and textareas
 * Revised button sizing to match updated input field and textarea styling
-* Bug fix to live option menu
-* Refactor sidebar and overlay JS modules
 
 ## 0.7.1
 
