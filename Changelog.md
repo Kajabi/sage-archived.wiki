@@ -1,6 +1,6 @@
 # Sage release notes
 
-## 0.9.1 (Upcoming)
+## 0.8.2 (Upcoming)
 
 ### Updated/Fixed
 * Changed the font size of the description title
