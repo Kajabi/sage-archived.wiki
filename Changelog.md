@@ -5,12 +5,14 @@
 ### Added
 * Revised JS structure for modules
 * Page Heading Object
+* Table element
 
 ### Updated/Fixed
 * Changed the font size of the description title
 * Changed the Form Section To an h3 vs h4
 * Bug fix to live option menu
 * Refactor sidebar and overlay JS modules
+* Corrected overflow on code status table
 
 ## 0.8.1 (Current)
 
