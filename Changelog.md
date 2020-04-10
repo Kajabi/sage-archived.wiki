@@ -1,22 +1,28 @@
 # Sage release notes
 
-## 0.9.0 (Upcoming)
+## 0.10.0 (Upcoming)
+
+### Added
+* Sage docs favicon 🍃 
+* Table element base styles
+
+### Updated/Fixed
+* Updated `package-lock.json` to address subdependency issue
+* Corrected horizontal overflow on code status table and status key
+
+## 0.9.0 (Current)
 
 ### Added
 * Revised JS structure for modules
 * Page Heading Object
-* Sage docs favicon 🍃 
-* Table element base styles
 
 ### Updated/Fixed
 * Changed the font size of the description title
 * Changed the Form Section To an h3 vs h4
 * Bug fix to live option menu
 * Refactor sidebar and overlay JS modules
-* Updated `package-lock.json` to address subdependency issue
-* Corrected horizontal overflow on code status table and status key
 
-## 0.8.1 (Current)
+## 0.8.1
 
 ### Added
 * Labels Object
