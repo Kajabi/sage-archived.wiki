@@ -9,6 +9,8 @@
 ### Updated/Fixed
 * Updated `package-lock.json` to address subdependency issue
 * Corrected horizontal overflow on code status table and status key
+* Properties tables updated to use new styles
+* Stylelint fixes and flattened CSS selector structure (WIP)
 
 ## 0.9.0 (Current)
 
