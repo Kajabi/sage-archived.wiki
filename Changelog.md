@@ -10,9 +10,12 @@
 * Updated `package-lock.json` to address subdependency issue
 * Corrected horizontal overflow on code status table and status key
 * Properties tables updated to use new styles
-* Stylelint fixes and flattened CSS selector structure (WIP)
+* Stylelint fixes and flattened CSS selector structure
+* Updates Color specs structure and fixes responsive issues
 * Refactoring and improvements to live stream features
 * Accessibility improvements to icon specs
+  * Made avatars scalable and more accessible
+  * Made avatar fallbacks for video tile grids
 
 ## 0.9.0 (Current)
 
