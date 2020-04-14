@@ -8,7 +8,7 @@ Our delightful Sage repository is built to be integrated as a part of the `kajab
 2. Update the Changelog here to accurately reflect what is included in this version.
 3. Complete our normal PR process to review and merge this branch, including providing a link to the updated Changelog. _PR process should validate that this changelog reflects the included changes._
 
-### Tag and create a release
+### Create a new release and tag
 1. Navigate to the "Code" tab in the Sage Github repo.
 2. You should see a bar with statistics listed near the top of the page, "500 commits", "33 branches", etc. Click on the item labelled with "x releases", which allows you to view all tags and previous releases.
 3. The view you'll land on should be "Releases", with a list of all previous releases.
