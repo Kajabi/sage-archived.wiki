@@ -6,6 +6,15 @@ Follow these steps to update Sage's version number:
 2. Update the Changelog here to accurately reflect what is included in this version.
 3. Complete our normal PR process to review and merge this branch, including providing a link to the updated Changelog. _PR process should validate that this changelog reflects the included changes._
 
+Next, we'll create a release and add a tag for reference. While this can be accomplished from the command-line, the simplest way is through GitHub's interface:
+1. Navigate to "Code" tab in the Sage Github repo.
+2. You should see a bar with statistics listed near the top of the page, "500 commits", "33 branches", etc. Click on the item labelled with "x releases", which allows you to view all tags and previous releases.
+3. The view you'll land on should be "Releases", with a list of previous releases
+4. Open a separate tab with the [current changelog](https://github.com/Kajabi/sage/wiki/Changelog). We'll use this to add notes to our release shortly.
+5. Back on the "Releases" view, note the _current_ release version numbering, and click on the "Draft a new release" button near the top of the page
+6. In the "Tag version" field, add your _incremented_ release version, for example "v1.0.1". Leave the target in the dropdown as "master": this will automatically tag the repo from the most current commit. We use semantic versioning with Sage, so be sure to [follow the guidelines](http://semver.org/) accordingly
+7. For the body text "Describe this release", copy and paste the notes from the Changelog
+
 Once the updated version is merged into the `master` branch this new version can be included in `kajabi-products` and any other repositories that use the Sage gem.
 
 Update this in `kajabi-products` as follows:
