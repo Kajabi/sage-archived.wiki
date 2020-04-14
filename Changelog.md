@@ -2,7 +2,12 @@
 
 ## 0.11.0 (Upcoming)
 
-Coming soon!
+### Added
+* Vertical alignment options with grid
+* Show/hide individual columns with grid
+
+### Updated/Fixed
+TBD
 
 ## 0.10.0 (Current)
 
