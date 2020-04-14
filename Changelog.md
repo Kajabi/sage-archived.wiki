@@ -11,6 +11,8 @@
 * Corrected horizontal overflow on code status table and status key
 * Properties tables updated to use new styles
 * Stylelint fixes and flattened CSS selector structure (WIP)
+* Refactoring and improvements to live stream features
+* Accessibility improvements to icon specs
 
 ## 0.9.0 (Current)
 
