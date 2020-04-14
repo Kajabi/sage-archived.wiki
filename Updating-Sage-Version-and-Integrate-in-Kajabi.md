@@ -1,12 +1,14 @@
 Our delightful Sage repository is built to be integrated as a part of the `kajabi-products` repository as a gem, so keeping Sage's version up to date is important to ensure the latest safe gem can be installed in that other repository. 
 
-Follow these steps to update Sage's version number:
+## Update Sage's version number
+
+### Follow these steps to update Sage's version number:
 
 1. On a new branch, modify `lib/sage/version.rb` to indicate the desired updated version number.
 2. Update the Changelog here to accurately reflect what is included in this version.
 3. Complete our normal PR process to review and merge this branch, including providing a link to the updated Changelog. _PR process should validate that this changelog reflects the included changes._
 
-Next, we'll create a release and add a tag for reference:
+### Tag and create a release
 1. Navigate to the "Code" tab in the Sage Github repo.
 2. You should see a bar with statistics listed near the top of the page, "500 commits", "33 branches", etc. Click on the item labelled with "x releases", which allows you to view all tags and previous releases.
 3. The view you'll land on should be "Releases", with a list of all previous releases.
@@ -17,6 +19,7 @@ Next, we'll create a release and add a tag for reference:
 8. For the body text "Describe this release", copy and paste the notes from the Changelog.
 9. That's it, you can now publish your release!
 
+## Update the Sage gem
 Once the updated version is merged into the `master` branch this new version can be included in `kajabi-products` and any other repositories that use the Sage gem.
 
 Update this in `kajabi-products` as follows:
