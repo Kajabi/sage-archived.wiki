@@ -1,6 +1,10 @@
 # Sage release notes
 
-## 0.10.0 (Upcoming)
+## 0.11.0 (Upcoming)
+
+Coming soon!
+
+## 0.10.0 (Current)
 
 ### Added
 * Sage docs favicon 🍃 
@@ -11,13 +15,14 @@
 * Corrected horizontal overflow on code status table and status key
 * Properties tables updated to use new styles
 * Stylelint fixes and flattened CSS selector structure
+* Updated icon font source files
 * Updates Color specs structure and fixes responsive issues
 * Refactoring and improvements to live stream features
 * Accessibility improvements to icon specs
   * Made avatars scalable and more accessible
   * Made avatar fallbacks for video tile grids
 
-## 0.9.0 (Current)
+## 0.9.0
 
 ### Added
 * Revised JS structure for modules
