@@ -1,6 +1,6 @@
 Our delightful Sage repository is built to be integrated as a part of the `kajabi-products` repository as a gem, so keeping Sage's version up to date is important to ensure the latest safe gem can be installed in that other repository. 
 
-## Update Sage's version number
+## Update Sage's version
 
 ### Follow these steps to update Sage's version number:
 
@@ -19,7 +19,7 @@ Our delightful Sage repository is built to be integrated as a part of the `kajab
 8. For the body text "Describe this release", copy and paste the notes from the Changelog.
 9. That's it, you can now publish your release!
 
-## Update the Sage gem
+## Integrate with Kajabi
 Once the updated version is merged into the `master` branch this new version can be included in `kajabi-products` and any other repositories that use the Sage gem.
 
 Update this in `kajabi-products` as follows:
