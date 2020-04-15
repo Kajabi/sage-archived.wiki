@@ -7,7 +7,7 @@
 * Show/hide individual columns with grid
 
 ### Updated/Fixed
-* Grid documentation updated: examples and guide (WIP)
+* Grid documentation updated: examples and guide
 
 ## 0.10.0 (Current)
 
