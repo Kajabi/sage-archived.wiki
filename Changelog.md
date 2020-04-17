@@ -1,6 +1,10 @@
 # Sage release notes
 
-## 0.11.0 (Upcoming)
+## 0.12.0 (Upcoming)
+
+TBD
+
+## 0.11.0 (Current)
 
 ### Added
 * Vertical alignment options with grid
@@ -12,7 +16,7 @@
 * Updated Avatars to consolidate scaling into the tiling modifier
 * Patched stray margin in radio and checkbox elements due to specificity conflict in main app styles
 
-## 0.10.0 (Current)
+## 0.10.0
 
 ### Added
 * Sage docs favicon 🍃 
