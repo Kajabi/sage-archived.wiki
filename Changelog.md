@@ -8,6 +8,8 @@
 
 ### Updated/Fixed
 * Grid documentation updated: examples and guide
+* Updated Avatars to consolidate scaling into the tiling modifier
+* Patched stray margin in radio and checkbox elements due to specificity conflict in main app styles
 
 ## 0.10.0 (Current)
 
