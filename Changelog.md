@@ -5,6 +5,7 @@
 ### Added
 * Vertical alignment options with grid
 * Show/hide individual columns with grid
+* Pagination Object
 
 ### Updated/Fixed
 * Grid documentation updated: examples and guide
