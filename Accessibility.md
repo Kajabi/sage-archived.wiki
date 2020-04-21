@@ -1,5 +1,5 @@
-## Meeting (and exceeding) our accessibility goals
-Our goal with Sage is to meet the [WCAG 2.1, Level AA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standard. However, our minimum expectation is WCAG 2.0, Level AA.
+## Our accessibility goals
+Our goal with Sage is to meet the [WCAG 2.1, Level AAA](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) standard whenever possible. However, per the [WCAG's own notes on conformance](https://www.w3.org/TR/UNDERSTANDING-WCAG20/conformance.html#uc-conformance-requirements-head), it's generally not possible to satisfy all AAA requirements across an entire site, therefore our _minimum_ expectation is WCAG 2.0, Level AA.
 
 ### Check Your Colors
 - Do not rely on color as a navigational tool or as the sole way to differentiate items
