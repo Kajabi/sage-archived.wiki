@@ -57,6 +57,4 @@ To keep code moving in the system it is key that every member of the team priori
 
 ### Versioning
 
-Once changes are final the version number should be bumped. This file can be found in: **lib/sage/version.rb**
-
-The last step is to head over to https://github.com/Kajabi/sage/wiki/Changelog and document the changes to the system.
+Once you have gotten approval to merge, follow the steps in [Updating and Integrating](https://github.com/Kajabi/sage/wiki/Updating-Sage-Version-and-Integrate-in-Kajabi) for a full overview of this process.
