@@ -14,7 +14,7 @@
 * [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage/wiki/Understanding-and-Maintaining-Type-Specs)
 * [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
 * [Sharing In-progress Work](https://github.com/Kajabi/sage/wiki/Sharing-in-progress-work)
-* [Updating Version Number and Integrating in Sage](https://github.com/Kajabi/sage/wiki/Updating-Sage-Version-and-Integrate-in-Kajabi)
+* [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
 **Updates**
 * [Changelog](https://github.com/Kajabi/sage/wiki/Changelog)
