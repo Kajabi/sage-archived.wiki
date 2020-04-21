@@ -57,4 +57,4 @@ To keep code moving in the system, it is key that every member of the team prior
 
 ### Versioning
 
-Once you have approval to merge, follow the steps in [Updating and Integrating](https://github.com/Kajabi/sage/wiki/Updating-Sage-Version-and-Integrate-in-Kajabi) for a full overview of this process.
+Once you have approval to merge, follow the steps in [Updating and Integrating](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi) for a full overview of this process.
