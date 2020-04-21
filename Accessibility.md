@@ -23,7 +23,9 @@ A good base level of accessibility isn't difficult with some advanced planning.
 Structure conveys meaning: HTML elements communicate to the browser the type of content they contain, and how the browser should render or treat that content. Instead of reaching for a `div` when creating a list of items or a clickable element, make use of an unordered list and a `button` element, respectively. This not only helps with semantics, but also [can take advantage of baked-in functionality](https://www.smashingmagazine.com/2019/02/buttons-interfaces/).
 
 #### Do I need `aria-xxx`?
-The first rule of ARIA is [not to use it](https://www.w3.org/TR/aria-in-html/#firstrule). Adding `aria-` attributes to your code may not even be necessary with properly semantic HTML, and many of these semantic elements add the bonus of supplying [landmarks and roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques#Landmark_roles) for screen readers. However, there are cases where `aria` roles, states, and properties can enhance user experience. See the WAI-ARIA authoring practices for some [useful examples](https://www.w3.org/TR/wai-aria-practices/#aria_ex).
+Maybe not! The first rule of ARIA is [not to use it](https://www.w3.org/TR/aria-in-html/#firstrule).
+
+With properly semantic HTML, adding `aria-` attributes to your code may not even be necessary. Many of these semantic elements add the bonus of supplying [landmarks and roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques#Landmark_roles) for screen readers. However, there are cases where `aria` roles, states, and properties can enhance the user experience. See the WAI-ARIA authoring practices for some [useful examples](https://www.w3.org/TR/wai-aria-practices/#aria_ex).
 
 #### Headings
 With heading elements (`h1` through `h6`), maintain a consistent hierarchy to indicate the importance of the item in the document. Skipping heading levels should be avoided at all costs — keep the hierarchy intact, and use CSS to style differences in visual font size.
