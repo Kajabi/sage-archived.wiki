@@ -1,7 +1,12 @@
 ## Dependencies
 - [Inter](https://github.com/rsms/inter) - Sage system font
 
-## References
+## Accessibility
+- [WebAIM WCAG checklist](https://webaim.org/standards/wcag/checklist)
+- [VoiceOver keyboard shortcuts](https://dequeuniversity.com/screenreaders/voiceover-keyboard-shortcuts)
+- [NVDA keyboard shortcuts](https://webaim.org/resources/shortcuts/nvda)
+
+## Inspiration and Influences
 - [Atomic Design](https://atomicdesign.bradfrost.com/table-of-contents/)
 - [Pattern Lab](https://patternlab.io/)
 - [Ant Design](https://ant.design/)
