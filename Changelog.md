@@ -1,10 +1,26 @@
 # Sage release notes
 
-## 0.12.0 (Upcoming)
+## 0.13.0 (Upcoming)
 
 TBD
 
-## 0.11.0 (Current)
+## 0.12.0 (Current)
+
+### Added
+* New Banner object for global announcements (see Alert entry below)
+* Skip to content link
+* New modifiers for buttons: `sage-btn--small` and `sage-btn--link`
+
+### Updated/Fixed
+* Alignment and spacing on the pagination object
+* "Banner" for in-page, user-driven actions renamed to Alert
+* Revised documentation structure with semantic elements
+* Links in sidebar rearranged to reflect updated URLs
+* sage-input error messaging & minor refactor to allow simpleform hints
+* sage-switch error messaging
+* Button margins removed
+
+## 0.11.0
 
 ### Added
 * Vertical alignment options with grid
