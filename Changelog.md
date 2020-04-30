@@ -6,7 +6,7 @@
 - TBD
 
 ### Updated/Fixed
-- Corrected hidden content on iOS in Panels (WIP)
+- Corrected hidden content bug in Panels with iOS
 
 
 ## 0.13.0 (Current)
