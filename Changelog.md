@@ -1,10 +1,32 @@
 # Sage release notes
 
-## 0.13.0 (Upcoming)
+## 0.14.0 (Upcoming)
 
-TBD
+### Added
+- TBD
 
-## 0.12.0 (Current)
+### Updated/Fixed
+- Corrected hidden content on iOS in Panels (WIP)
+
+
+## 0.13.0 (Current)
+
+### Added
+* New Billboard Object
+* Rails template markup examples added for elements:
+  - Radio
+  - Switch
+  - Label
+  - Form input
+  - Form textarea
+  - Loader
+  - Danger button
+
+### Updated/Fixed
+* Updated the panel object to having both a header and a footer 
+* Fixed error and refactored `banner.js`
+
+## 0.12.0
 
 ### Added
 * New Banner object for global announcements (see Alert entry below)
