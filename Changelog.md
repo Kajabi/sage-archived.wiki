@@ -3,12 +3,14 @@
 ## 0.14.0 (Upcoming)
 
 ### Added
-- TBD
+* Rails template markup examples added for elements:
+  - Table
+  - Card
 
 ### Updated/Fixed
-- Corrected hidden content bug in Panels with iOS
-- Revised default icon font-size to use `1em` instead of `1rem`
-- Consolidated `sage-btn--danger` element into `sage-btn`
+* Corrected hidden content bug in Panels with iOS
+* Revised default icon font-size to use `1em` instead of `1rem`
+* Consolidated `sage-btn--danger` element into `sage-btn`
 
 
 ## 0.13.0 (Current)
