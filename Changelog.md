@@ -4,6 +4,7 @@
 
 ### Added
 * Rails template markup examples added for elements:
+  - Live stream wrapper
   - Table
   - Card
 
