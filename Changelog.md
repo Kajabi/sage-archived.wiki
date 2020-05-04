@@ -7,6 +7,7 @@
   - Live stream wrapper
   - Table
   - Card
+* Added a base Markdown template for new Pull Requests
 
 ### Updated/Fixed
 * Corrected hidden content bug in Panels with iOS
