@@ -1,3 +1,5 @@
+# Working with our codebase
+
 We follow the rules and guidelines established in the [Kajabi Git and GitHub documentation](https://www.notion.so/kajabi/Git-and-GitHub-fbba8a2f4db040ecb4844188039d2865) when working on bugs and feature requests.
 
 In general, the main points are:
