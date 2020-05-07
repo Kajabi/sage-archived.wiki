@@ -13,6 +13,7 @@
 - [Atomic Design](https://atomicdesign.bradfrost.com/table-of-contents/)
 - [Pattern Lab](https://patternlab.io/)
 - [IBM Carbon](https://www.carbondesignsystem.com/)
+- [REI Cedar](https://rei.github.io/rei-cedar-docs/)
 - [Shopify Polaris](https://polaris.shopify.com)
 - [Duet Design System](https://www.duetds.com/)
 - [US Web Design System](https://designsystem.digital.gov)
