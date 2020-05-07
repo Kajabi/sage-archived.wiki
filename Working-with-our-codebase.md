@@ -3,10 +3,7 @@ We follow the rules and guidelines established in the [Kajabi Git and GitHub doc
 In general, the main points are:
 1. `master` is the primary development branch and source of truth
 2. All work is performed in *new* feature branches off of `master.`
-3. Feature branches should be named in the format `jad-1005_some_feature_description`, where
-	* `jad`: your initials
-	* `1005`: the issue number for the feature on GitHub
-	* `some_feature_description`: a brief description of the update or feature
+3. Feature branches should follow the [established naming format](#branch-naming)
 4. Rebase  `master` onto your feature branch whenever possible. This will keep your branch current when it comes time to merge.
 5. Avoid using the GitHub merge button. Instead, follow the merge pattern below.
 
@@ -16,18 +13,29 @@ NOTE: These instructions are intended for use from the command line (we recommen
 
 If you aren't comfortable with [git or some of these commands](https://try.github.io/), do not hesitate to ask others for assistance.
 
+## Branch naming
+Branch names should follow the pattern `jad-1005_some_feature_description`, where
+* `jad`: your initials
+* `1005`: the issue number for the feature on GitHub
+* `some_feature_description`: a brief description of the update or feature
+
 ## Issues
-We strongly recommend beginning any development work from a new or existing [Issue](https://github.com/Kajabi/sage/issues).
+We strongly recommend beginning any development work from a new or existing [Issue](https://github.com/Kajabi/sage/issues). One method to do so is by converting an Issue to a Pull Request (PR) using [hub](https://hub.github.com/).
 
-One method to accomplish this is to convert an Issue to a Pull Request through [hub](https://hub.github.com/).
+### Converting Issues to Pull Requests
+1. Install [hub](https://hub.github.com/)
+2. Convert an Issue with  `<issue number>` , into a draft PR using the command: `hub pull-request -d -i <issue number>`.
 
-See the Issues page for more detail (coming soon).
+Be aware that this conversion process is one-way, meaning you cannot convert the PR back to an Issue afterwards.
+
+See the Issues page for additional detail (coming soon).
 
 ## Pull Requests and merging your work
 The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `master` branch — it creates a timeline/history on `master` that is easier to digest when tracking a feature's commits.
 
-### Create a new branch
+### Branch naming conventions
 
+### Create a new branch
 Base your feature branch off of `master`:
 1. Check out `master`: `git checkout master`
 2. Make sure you have the latest changes from `master` with `git pull --rebase origin master`
