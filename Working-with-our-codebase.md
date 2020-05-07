@@ -17,8 +17,9 @@ NOTE: These instructions are intended for use from the command line (we recommen
 If you aren't comfortable with [git or some of these commands](https://try.github.io/), do not hesitate to ask others for assistance.
 
 ## Issues
-We strongly recommend beginning any development work from a new or existing [Issue]([Issues · Kajabi/sage · GitHub](https://github.com/Kajabi/sage/issues).
-See the Issues page for more detail.
+We strongly recommend beginning any development work from a new or existing [Issue](https://github.com/Kajabi/sage/issues).
+
+One method to accomplish this is to convert an Issue to a Pull Request through [hub](https://hub.github.com/). See the Issues page for more detail.
 
 ## Pull Requests and merging your work
 The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `master` branch — it creates a timeline/history on `master` that is easier to digest when tracking a feature's commits.
