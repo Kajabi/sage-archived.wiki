@@ -19,7 +19,9 @@ If you aren't comfortable with [git or some of these commands](https://try.githu
 ## Issues
 We strongly recommend beginning any development work from a new or existing [Issue](https://github.com/Kajabi/sage/issues).
 
-One method to accomplish this is to convert an Issue to a Pull Request through [hub](https://hub.github.com/). See the Issues page for more detail.
+One method to accomplish this is to convert an Issue to a Pull Request through [hub](https://hub.github.com/).
+
+See the Issues page for more detail (coming soon).
 
 ## Pull Requests and merging your work
 The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `master` branch — it creates a timeline/history on `master` that is easier to digest when tracking a feature's commits.
@@ -31,10 +33,12 @@ Base your feature branch off of `master`:
 2. Make sure you have the latest changes from `master` with `git pull --rebase origin master`
 3. Create a new branch using the feature branch naming convention noted above: `git checkout -b jad-1005_some_feature_description`
 
-### Updating your branch
-Once you've begun new work, create a PR as soon as possible in GitHub so your progress can be accommodated. This helps ensure that other developers are not duplicating work in a different branch.
+### Create a pull request
+Once you've begun new work, create a PR __as soon as possible__ in GitHub so your progress can be accounted for. Among other things, this helps ensure that other developers are not creating duplicating work in a different branch.
 
-1. `git push -u origin jad-1005_some_feature_description`
+1. `git push -u origin jad-1005_some_feature_description` will push your local branch to GitHub
+2. In the Sage GitHub repository, you should now see your branch listed near the top of the page with a "Compare & pull request" button.
+  a. If you're following the [recommended flow of converting Issues to Pull Requests](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase/_edit#issues), you'll 
 
 ### Get your branch ready for review
 
