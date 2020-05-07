@@ -1,9 +1,6 @@
-# Working with our codebase
-
 We follow the rules and guidelines established in the [Kajabi Git and GitHub documentation](https://www.notion.so/kajabi/Git-and-GitHub-fbba8a2f4db040ecb4844188039d2865) when working on bugs and feature requests.
 
 In general, the main points are:
-
 1. `master` is the primary development branch and source of truth
 2. All work is performed in *new* feature branches off of `master.`
 3. Feature branches should be named in the format `jad-1005_some_feature_description`, where
@@ -17,20 +14,21 @@ In general, the main points are:
 
 NOTE: These instructions are intended for use from the command line (we recommend [iTerm](https://www.iterm2.com/)), though many of these flows can also be performed with a standalone GUI client such as [GitHub Desktop](https://desktop.github.com/), [SourceTree](https://www.sourcetreeapp.com/), or even with [certain code editors](https://code.visualstudio.com/), if necessary. We recommend using the command line before moving to a GUI, as there are nuances to certain commands that can be glossed over or confusing with a GUI — for example, rebasing.
 
-If you aren't comfortable with [git or some of these commands](https://try.github.io/), do not hesitate to ask for help.
+If you aren't comfortable with [git or some of these commands](https://try.github.io/), do not hesitate to ask others for assistance.
 
 ## Issues
+We strongly recommend beginning any development work from a new or existing [Issue]([Issues · Kajabi/sage · GitHub](https://github.com/Kajabi/sage/issues).
+See the Issues page for more detail.
 
 ## Pull Requests and merging your work
 The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `master` branch — it creates a timeline/history on `master` that is easier to digest when tracking a feature's commits.
 
 ### Create a new branch
 
-1. Base your feature branch off of `master`:
-* Check out `master`: `git checkout master`
-* Make sure you have the latest changes from `master` with `git pull --rebase origin master`
-* Create a new branch using the feature branch naming convention noted above: `git checkout -b jad-1005_some_feature_description`
-2. Make changes in your branch
+Base your feature branch off of `master`:
+1. Check out `master`: `git checkout master`
+2. Make sure you have the latest changes from `master` with `git pull --rebase origin master`
+3. Create a new branch using the feature branch naming convention noted above: `git checkout -b jad-1005_some_feature_description`
 
 ### Updating your branch
 Once you've begun new work, create a PR as soon as possible in GitHub so your progress can be accommodated. This helps ensure that other developers are not duplicating work in a different branch.
@@ -58,5 +56,3 @@ Once you've begun new work, create a PR as soon as possible in GitHub so your pr
 	* `git branch -d jad-1005_some_feature_description`
 	* `git push --delete origin jad-1005_some_feature_description` (If you receive the error `unable to delete 'branch-name': remote ref does not exist`, GitHub's delete-merged-branch bot has done this for you automatically.)
 * At this point you can either wait for your changes to ride out with the next deploy the team kicks off, or if it's urgent (and you're comfortable doing so), you can [do the deploy yourself](https://github.com/Kajabi/kajabi-products#deploying-to-heroku).
-
-#Sage #UXD
