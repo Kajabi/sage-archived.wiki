@@ -4,6 +4,7 @@
 * [Setup](https://github.com/Kajabi/sage/wiki/Setup)
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
+* [Code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
 
 **Guidelines**
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
