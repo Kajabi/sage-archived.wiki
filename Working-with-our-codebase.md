@@ -1,11 +1,11 @@
 We follow the rules and guidelines established in the [Kajabi Git and GitHub documentation](https://www.notion.so/kajabi/Git-and-GitHub-fbba8a2f4db040ecb4844188039d2865) when working on bugs and feature requests.
 
 In general, the main points are:
-1. `master` is the primary development branch and source of truth
-2. All work is performed in *new* feature branches off of `master.`
+1. `master` is the primary development branch and source of truth.
+2. All work is performed in *new* feature branches off of `master`.
 3. Feature branches should follow the [established naming format](#branch-naming-conventions)
 4. Rebase  `master` onto your feature branch whenever possible. This will keep your branch current when it comes time to merge.
-5. Avoid using the GitHub merge button. Instead, follow the merge pattern below.
+5. Avoid using the GitHub merge button. 
 
 ---
 
@@ -34,11 +34,14 @@ One method to do so is to convert an Issue to a Pull Request (PR) using [hub](ht
 Alternatively, you can manually create a Pull Request, referencing the Issue # in the PR's description to link them together. This has the benefit of separated tracking, in the rare case work in your branch is dropped or becomes stale. The disadvantage here being the need to maintain and update both the Issue and PR during the work cycle.
 
 ## Pull Requests and merging
+
+### General guidelines
+- Keep Pull Requests small. Large PRs, while sometimes unavoidable, are more difficult and time consuming to review than smaller PRs. Whenever possible, try to avoid PRs longer than 300 lines. This makes reviewing easier, less time consuming, and more enjoyable for everyone.
+- Aim to open new PRs soon after your first commit. This helps ensure that other developers are not duplicating work in a different branch and brings visibility to potential blockers.
+
 The following flows should be used for all new work. Doing so prevents other features from being mingled with your own in the `master` branch — it creates a timeline/history on `master` that is easier to digest when tracking a feature's commits.
 
 ### Create a pull request
-Once you've started work on a branch, create a PR __as soon as possible__ in GitHub so your progress can be accounted for. Among other things, this helps ensure that other developers are not duplicating work in a different branch.
-
 1. `git push -u origin abc-1234_some_feature_description` will push your local branch to GitHub
 2. In the Sage GitHub repository, you should now see your branch listed in a banner near the top of the page
     - If you plan to follow the recommended flow of converting Issues to Pull Requests, skip the remaining instructions here, and proceed to that section to [convert the Issue](#converting-issues-to-pull-requests).
