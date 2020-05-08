@@ -18,12 +18,12 @@ Base your feature branch off of `master`.
 
 1. Check out `master`: `git checkout master`
 2. Make sure you have the latest changes from `master` with `git pull --rebase origin master`
-3. Create a new branch using the [branch naming convention](#branch-naming-conventions) noted below: `git checkout -b jad-1005_some_feature_description`
+3. Create a new branch using the [branch naming convention](#branch-naming-conventions) noted below: `git checkout -b abc-1234_some_feature_description`
 
 ### Branch naming conventions
-Branch names should follow the pattern `jad-1005_some_feature_description`, where:
-* `jad`: your initials
-* `1005`: the issue number for the feature on GitHub
+Branch names should follow the pattern `abc-1234_some_feature_description`, where:
+* `abc`: your initials
+* `1234`: the issue number for the feature on GitHub
 * `some_feature_description`: a brief description of the update or feature
 
 ## Issues
@@ -39,7 +39,7 @@ The following flows should be used for all new work. Doing so prevents other fea
 ### Create a pull request
 Once you've started work on a branch, create a PR __as soon as possible__ in GitHub so your progress can be accounted for. Among other things, this helps ensure that other developers are not duplicating work in a different branch.
 
-1. `git push -u origin jad-1005_some_feature_description` will push your local branch to GitHub
+1. `git push -u origin abc-1234_some_feature_description` will push your local branch to GitHub
 2. In the Sage GitHub repository, you should now see your branch listed in a banner near the top of the page 
     a. If you plan to follow the recommended flow of converting Issues to Pull Requests, skip the remaining instructions here, and proceed to that section to [convert the Issue](#converting-issues-to-pull-requests)
     b. To manually create a PR, In the Sage GitHub repository, click the "Compare & pull request" button in the banner. A new window will open for a PR with your branch.
@@ -51,16 +51,16 @@ Once you've started work on a branch, create a PR __as soon as possible__ in Git
 ### Converting Issues to Pull Requests
 **Be aware that this conversion process is one-way, meaning you cannot convert the PR back to an Issue afterwards.**
 1. Install [hub](https://hub.github.com/)
-2. `git push -u origin jad-1005_some_feature_description` to push your local branch to GitHub
+2. `git push -u origin abc-1234_some_feature_description` to push your local branch to GitHub
 3. Convert an Issue with a specified `<issue number>` into a draft PR by using the command: `hub pull-request -d -i <issue number>`.
 
 ### Getting your branch ready for review
 1. Push to GitHub so you can request code review:
-  * `git push -u origin jad-1005_some_feature_description`
+  * `git push -u origin ab-1234_some_feature_description`
 2. Rebase your branch on top of `master`:
   * `git checkout master`
   * `git pull --rebase origin master`
-  * `git checkout jad-1005_some_feature_description`
+  * `git checkout abc-1234_some_feature_description`
   * `git rebase master`
 3. Resolve conflicts if necessary
 4. Push your feature branch back up to GitHub: `git push --force`
@@ -70,9 +70,9 @@ If your PR is in [draft mode](https://help.github.com/en/github/collaborating-wi
 ### Your PR is approved and ready to merge
 * Merge your work  into `master`:
   - `git checkout master`
-  - `git merge --no-ff jad-1005_some_feature_description`
+  - `git merge --no-ff abc-1234_some_feature_description`
   - `git push origin master`
 * Delete local and remote feature branches when you are ready
-  - `git branch -d jad-1005_some_feature_description`
-  - `git push --delete origin jad-1005_some_feature_description` 
+  - `git branch -d abc-1234_some_feature_description`
+  - `git push --delete origin abc-1234_some_feature_description` 
 If you receive the error `unable to delete 'branch-name': remote ref does not exist`, GitHub's delete-merged-branch bot has done this for you automatically.)
