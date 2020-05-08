@@ -40,9 +40,9 @@ The following flows should be used for all new work. Doing so prevents other fea
 Once you've started work on a branch, create a PR __as soon as possible__ in GitHub so your progress can be accounted for. Among other things, this helps ensure that other developers are not duplicating work in a different branch.
 
 1. `git push -u origin abc-1234_some_feature_description` will push your local branch to GitHub
-2. In the Sage GitHub repository, you should now see your branch listed in a banner near the top of the page 
-    a. If you plan to follow the recommended flow of converting Issues to Pull Requests, skip the remaining instructions here, and proceed to that section to [convert the Issue](#converting-issues-to-pull-requests)
-    b. To manually create a PR, In the Sage GitHub repository, click the "Compare & pull request" button in the banner. A new window will open for a PR with your branch.
+2. In the Sage GitHub repository, you should now see your branch listed in a banner near the top of the page
+    - If you plan to follow the recommended flow of converting Issues to Pull Requests, skip the remaining instructions here, and proceed to that section to [convert the Issue](#converting-issues-to-pull-requests).
+    - To manually create a PR, In the Sage GitHub repository, click the "Compare & pull request" button in the banner. A new window will open for a PR with your branch.
 3. Fill out the description and associated metadata such as Labels
 4. If not already set, add yourself as the assignee
 5. Link the PR to the Issue using one of the automatic [GitHub keywords](https://help.github.com/en/enterprise/2.16/user/github/managing-your-work-on-github/closing-issues-using-keywords). This will close any associated issues once your PR has merged
