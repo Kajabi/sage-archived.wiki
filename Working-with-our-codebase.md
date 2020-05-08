@@ -68,11 +68,13 @@ Once you've started work on a branch, create a PR __as soon as possible__ in Git
 If your PR is in [draft mode](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests#draft-pull-requests), remember to mark it as ready for review to reviewers will receive a request.
 
 ### Your PR is approved and ready to merge
-* Merge your work  into `master`:
+Now that your PR has received approval from one or more team members, nice work! You're ready to merge into the `master` branch. Follow the steps below to make sure the process goes smoothly.
+1. In the time since your PR was in review, there may have been changes to `master`. Follow all steps in ["Getting your branch ready for review"](#getting-your-branch-ready-for-review) above to make sure your branch is in sync with the latest updates.
+2. Merge your work into `master`:
   - `git checkout master`
   - `git merge --no-ff abc-1234_some_feature_description`
   - `git push origin master`
-* Delete local and remote feature branches when you are ready
+3. Delete local and remote feature branches when you are ready
   - `git branch -d abc-1234_some_feature_description`
   - `git push --delete origin abc-1234_some_feature_description` 
 If you receive the error `unable to delete 'branch-name': remote ref does not exist`, GitHub's delete-merged-branch bot has done this for you automatically.)
