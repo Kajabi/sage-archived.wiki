@@ -3,7 +3,7 @@ This is a non-destructive way to use your currently checked out local Sage branc
 ## Configure Bundler
 The script sets a global Bundler config that will use your local Sage gem in place of our current `master` Sage gem branch (https://github.com/Kajabi/sage).
 
-**These settings are global will apply anywhere `bundle` is run. –** It's best to unset when bundling other repos to prevent unexpected behavior.
+**These settings are global and will apply anywhere `bundle` is run.** It's best to unset when bundling other repos to prevent unexpected behavior.
 
 ---
 
