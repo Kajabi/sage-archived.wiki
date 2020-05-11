@@ -27,7 +27,7 @@ kajabi-sage-local()
 }
 ```
 
-### Usage
+### Use Configuration
 To set the local location, pass the relative path as an argument.
 ``` shell
 $ kajabi-sage-local RELATIVE_PATH_TO_LOCAL_SAGE_GEM
@@ -62,6 +62,7 @@ Run Kajabi-Products how you normally would.
 
 ---
 
+### Remove Configuration
 To unset the configuration:
 ``` shell
 $ kajabi-sage-local false
