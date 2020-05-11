@@ -32,7 +32,7 @@ kajabi-sage-local()
 ## Use Configuration
 To set the local location, pass the relative path as an argument.
 ``` shell
-$ kajabi-sage-local # RELATIVE_PATH_TO_LOCAL_SAGE_GEM ../sage
+$ kajabi-sage-local RELATIVE_PATH_TO_LOCAL_SAGE_GEM # ../sage
 ```
 
 
