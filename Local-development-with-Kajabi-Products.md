@@ -1,4 +1,4 @@
-# Use Your Local Sage Gem In Kajabi-Products
+### Use Your Local Sage Gem In Kajabi-Products
 
 This is a non-destructive way to use your currently checked out local Sage branch within your local Kajabi-Products app. It avoids updating Kajabi-Products' gemfile directly which can create extra commits and noisy merge conflicts within `gemfile.lock`.
 
