@@ -58,7 +58,7 @@ $ bundle config
 
 ```
 
-Run Kajabi-Products.
+Run Kajabi-Products how you normally would.
 
 ---
 
