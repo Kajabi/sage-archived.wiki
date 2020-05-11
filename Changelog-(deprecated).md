@@ -1,7 +1,7 @@
-# Sage release notes
+# This page has been deprecated and is maintained only as an archive. Please visit the [Releases]( https://github.com/Kajabi/sage/releases) page for the most recent updates.
 
-## This page has been deprecated and is maintained only as an archive. Please visit the [Releases]( https://github.com/Kajabi/sage/releases) page for the most recent updates.
 
+## Sage release notes
 
 ## 0.14.0
 
