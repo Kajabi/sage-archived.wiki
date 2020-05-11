@@ -5,6 +5,8 @@
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 * [Code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
+* [Local Development In Kajabi-Products](https://github.com/Kajabi/sage/wiki/Local-Sage-Gem-with-Kajabi-Products)
+
 
 **Guidelines**
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
