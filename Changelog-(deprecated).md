@@ -1,6 +1,9 @@
 # Sage release notes
 
-## 0.14.0 (Upcoming)
+## This page has been deprecated and is maintained only as an archive. Please visit the [Releases]( https://github.com/Kajabi/sage/releases) page for the most recent updates.
+
+
+## 0.14.0
 
 ### Added
 * Rails template markup examples added for elements:
@@ -15,7 +18,7 @@
 * Consolidated `sage-btn--danger` element into `sage-btn`
 
 
-## 0.13.0 (Current)
+## 0.13.0
 
 ### Added
 * New Billboard Object
