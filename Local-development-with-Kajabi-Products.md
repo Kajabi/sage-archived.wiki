@@ -13,7 +13,7 @@ The function sets a global Bundler config that will use your local Sage gem in p
 Depending on your shell (`zsh`/`bash`), add this function to your `~/.zshrc` or `~/.bashrc`:
 
 ``` shell
-kajabi-sage-local()
+kajabi-sage-local-gem()
 {
   if [ "$1" = "false" ]; then
     echo "REMOVING: Bundle config Sage local gem definition"
@@ -32,7 +32,7 @@ kajabi-sage-local()
 ## Use Configuration
 To set the local location, pass the relative path as an argument.
 ``` shell
-$ kajabi-sage-local RELATIVE_PATH_TO_LOCAL_SAGE_GEM # ../sage
+$ kajabi-sage-local-gem RELATIVE_PATH_TO_LOCAL_SAGE_GEM # ../sage
 ```
 
 
@@ -66,5 +66,5 @@ Run Kajabi-Products how you normally would.
 ## Remove Configuration
 To unset the configuration:
 ``` shell
-$ kajabi-sage-local false
+$ kajabi-sage-local-gem false
 ```
