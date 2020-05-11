@@ -48,7 +48,7 @@ $ bundle config
 # Set for the current user (/Users/~/~/.bundle/config): true
 
 # local.sage
-# Set for the current user (/Users/~/~/.bundle/config): "/Users/~/~/Sage"
+# Set for the current user (/Users/~/~/.bundle/config): "/Users/~/~/sage"
 
 # gems.contribsys.com
 # Set for your local app (/Users/~/~/kajabi-products/.bundle/config): "XXX"
