@@ -60,5 +60,5 @@ $ bundle config
 
 To unset the configuration:
 ``` shell
-$ kajabi-sage-local ../sage
+$ kajabi-sage-local false
 ```
