@@ -6,7 +6,7 @@ This is a non-destructive way to use your currently checked out local Sage branc
 
 The function sets a global Bundler config that will use your local Sage gem in place of the Kajabi-Products Gemfile location definition.
 
-**These settings are global and will apply anywhere `bundle` is run. [Remove the configuration](#remove-configuration) when bundling other repos to prevent unexpected behavior.**
+**[Remove the configuration](#remove-configuration) to revert back to the current Sage release.**
 
 
 ## Install
@@ -22,8 +22,8 @@ kajabi-sage-local-gem()
     bundle install
   else
     echo "SETTING: Bundle default to the Sage gem local location $1, using the current checked out Sage branch."
-    bundle config disable_local_branch_check true
-    bundle config local.sage $1
+    bundle config --local disable_local_branch_check true
+    bundle config --local local.sage $1
     bundle install
   fi;
 }
