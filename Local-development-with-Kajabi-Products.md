@@ -56,6 +56,7 @@ $ bundle config
 # bootboot_env_prefix
 # Set for your local app (/Users/~/~/kajabi-products/.bundle/config): "KAJABI_DEPENDENCIES"
 
+
 ```
 
 To unset the configuration:
