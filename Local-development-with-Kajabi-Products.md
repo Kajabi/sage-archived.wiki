@@ -4,7 +4,7 @@ This is a non-destructive way to use your currently checked out local Sage branc
 
 ### How It Works
 
-The function sets a global Bundler config that will use your local Sage gem in place of the current release of the Sage gem (https://github.com/Kajabi/sage).
+The function sets a global Bundler config that will use your local Sage gem in place of the Kajabi-Products Gemfile location definition.
 
 **These settings are global and will apply anywhere `bundle` is run. [Remove the configuration](#remove-configuration) when bundling other repos to prevent unexpected behavior.**
 
