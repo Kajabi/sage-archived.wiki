@@ -1,13 +1,15 @@
+# Use Your Local Sage Gem In Kajabi-Products
+
 This is a non-destructive way to use your currently checked out local Sage branch within your local Kajabi-Products app. It avoids updating Kajabi-Products' gemfile directly which can create extra commits and noisy merge conflicts within `gemfile.lock`.
 
-## Configure Bundler
+### How It Works
+
 The function sets a global Bundler config that will use your local Sage gem in place of the current release of the Sage gem (https://github.com/Kajabi/sage).
 
-**These settings are global and will apply anywhere `bundle` is run.** It's best to unset when bundling other repos to prevent unexpected behavior.
+**These settings are global and will apply anywhere `bundle` is run. [Remove the configuration](#remove-configuration) when bundling other repos to prevent unexpected behavior.**
 
----
 
-### Via Command Line
+## Install
 Depending on your shell (`zsh`/`bash`), add this function to your `~/.zshrc` or `~/.bashrc`:
 
 ``` shell
@@ -27,7 +29,7 @@ kajabi-sage-local()
 }
 ```
 
-### Use Configuration
+## Use Configuration
 To set the local location, pass the relative path as an argument.
 ``` shell
 $ kajabi-sage-local RELATIVE_PATH_TO_LOCAL_SAGE_GEM
@@ -60,9 +62,8 @@ $ bundle config
 
 Run Kajabi-Products how you normally would.
 
----
 
-### Remove Configuration
+## Remove Configuration
 To unset the configuration:
 ``` shell
 $ kajabi-sage-local false
