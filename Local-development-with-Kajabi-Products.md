@@ -58,6 +58,10 @@ $ bundle config
 
 ```
 
+Run Kajabi-Products.
+
+---
+
 To unset the configuration:
 ``` shell
 $ kajabi-sage-local false
