@@ -20,6 +20,6 @@
 * [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
 **Updates**
-* [Releases and changelog](https://github.com/Kajabi/sage/releases)
+* [Release list and changelog](https://github.com/Kajabi/sage/releases)
 * [Resources](https://github.com/Kajabi/sage/wiki/Resources)
 
