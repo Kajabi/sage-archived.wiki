@@ -21,7 +21,7 @@ kajabi-sage-local()
     bundle config --delete local.sage
     bundle install
   else
-    echo "SETTING: Bundle config to default to the Sage gem local location $1, using the current checked out branch."
+    echo "SETTING: Bundle default to the Sage gem local location $1, using the current checked out branch."
     bundle config disable_local_branch_check true
     bundle config local.sage $1
     bundle install
