@@ -15,17 +15,25 @@ Depending on your shell (`zsh`/`bash`), add this function to your `~/.zshrc` or 
 ``` shell
 kajabi-sage-local-gem()
 {
-  if [ "$1" = "false" ]; then
-    echo "REMOVING: Bundle config Sage local gem definition"
-    bundle config --delete disable_local_branch_check
-    bundle config --delete local.sage
-    bundle install
+  if [ -z "$1" ]; then
+    echo "ERROR: Requires the relative path of Sage gem or false to remove."
   else
-    echo "SETTING: Bundle default to the Sage gem local location $1, using the current checked out Sage branch."
-    bundle config --local disable_local_branch_check true
-    bundle config --local local.sage $1
+    if [ "$1" = "false" ]; then
+      echo "\nREMOVING: Bundle config Sage local gem definition"
+      echo "-------------------------------------------------"
+      bundle config --delete disable_local_branch_check
+      bundle config --delete local.Sage
+    else
+      echo "\nSETTING: Bundle config to the Sage gem local location to $1 and using the currently checked out Sage branch."
+      echo "-------------------------------------------------"
+      bundle config --local disable_local_branch_check true
+      bundle config --local local.Sage $1
+    fi;
     bundle install
-  fi;
+    echo "\n\nBundle Config"
+    echo "-------------------------------------------------"
+    bundle config
+  fi
 }
 ```
 
