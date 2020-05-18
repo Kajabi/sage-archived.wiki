@@ -8,10 +8,12 @@ Our goal with Sage is to meet the [WCAG 2.1, Level AAA](https://www.w3.org/WAI/s
 
 ### Describe Images
 
-Without exception, images should **always** include an `alt` attribute in the markup/code. For purely decorative images, a blank (`alt=""`) value is valid, but in all other cases the `alt` text should succinctly describe an image's contents or meaning. When in doubt, follow this general guideline:
+Without exception, images should **always** include an `alt` attribute in the markup/code. For purely decorative images, a blank (`alt=""`) value is valid, but in all other cases the `alt` text should succinctly describe an image's contents, or more importantly, its meaning. When in doubt, follow this general guideline:
 > If the content that the image conveys is presented within text in the surrounding context of the image, then an empty alt attribute may suffice.
 
-For a solid overview on writing alt text, please [refer to this WebAIM guide](https://webaim.org/techniques/alttext/).
+Note that an empty `alt` attribute is completely different from not including an `alt` attribute. An empty `alt` attribute signifies that the image is not meaningful when relating to the content, but leaving out the attribute completely could result in a screenreader listing the image file's `src` instead. This is extremely likely to cause confusion.
+
+For a solid overview on writing alt text, [refer to the WebAIM guide](https://webaim.org/techniques/alttext/) or [this article on accessible images](https://www.smashingmagazine.com/2020/05/accessible-images/).
 
 ### Plan For The Keyboard
 
