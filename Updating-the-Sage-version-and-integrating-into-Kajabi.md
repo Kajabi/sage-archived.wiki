@@ -27,3 +27,6 @@ Update this in `kajabi-products` as follows:
 1. On a new branch, run `bundle update sage --conservative` to safely update just Sage and its necessary dependencies. Spin up the app to ensure the new gem does not create issues. Resolve any that occur.
 2. Commit the changed files and open a PR. Follow the normal PR process, ensuring that at least the SRE team is included and approves before merging into master.
 3. Once merged, the new gem can safely be used in consecutive work.
+
+## Update the Sage public site
+- TBD
