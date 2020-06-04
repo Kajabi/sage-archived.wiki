@@ -13,4 +13,4 @@ Color profile:
 - [Color models and color spaces](https://programmingdesignsystems.com/color/color-models-and-color-spaces/index.html)
 - [Improving color on the web](https://webkit.org/blog/6682/improving-color-on-the-web/)
 - [The HSB Color System: A Practitioner's Primer](https://learnui.design/blog/the-hsb-color-system-practicioners-primer.html)
-- [Original spec for sRGB](https://www.w3.org/Graphics/Color/sRGB.html)
+- [Original spec for sRGB - a boring read](https://www.w3.org/Graphics/Color/sRGB.html)
