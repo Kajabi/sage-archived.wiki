@@ -13,6 +13,7 @@
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
+* [Color Spaces/Profiles](https://github.com/Kajabi/sage/wiki/Color-Spaces-&-Profiles)
 * [JS & Test Binding Conventions](https://github.com/Kajabi/sage/wiki/Javascript-&-Test-Binding-Conventions)
 * [Understanding and Maintaining Type Specs](https://github.com/Kajabi/sage/wiki/Understanding-and-Maintaining-Type-Specs)
 * [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
