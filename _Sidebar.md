@@ -19,6 +19,7 @@
 * [Updating Icons](https://github.com/Kajabi/sage/wiki/Updating-Icons)
 * [Sharing In-progress Work](https://github.com/Kajabi/sage/wiki/Sharing-in-progress-work)
 * [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
+* [Deprecation](https://github.com/Kajabi/sage/wiki/Deprecation)
 
 **Updates**
 * [Release list and changelog](https://github.com/Kajabi/sage/releases)
