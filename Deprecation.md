@@ -1,6 +1,6 @@
 Deprecation of code can be handled through two approaches:
 
-### 1. Transitional Deprecation
+### 1. Transitional deprecation
 
 Components that are in process of being deprecated may simply be marked using the `stop` keyword for the corresponding entries in `sage_elements` within `elements_helper.rb` and `sage_objects` within `objects_helper.rb`. The result is that the elements will remain in the code system and documentation site but receive deprecation indicators on the Status page.
 
