@@ -11,6 +11,7 @@
 **Guidelines**
 * [Voice & Tone](https://github.com/Kajabi/sage/wiki/Voice-&-Tone)
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
+* [Z-index Scale](https://github.com/Kajabi/sage/wiki/Z-index-Scale)
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
