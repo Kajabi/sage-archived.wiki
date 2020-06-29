@@ -12,6 +12,6 @@ Initial increment levels should be by `100` unless negative. For example, `sage-
 | nav | 4000 | uses underlay, not overlay |
 | overlay | 5000 | |
 | modal | 6000 | |
-| -- | | 7000 | reserved for future use |
+| -- | 7000 | reserved for future use |
 | priority | 8000 | |
 | nuclear | 9000 | |
