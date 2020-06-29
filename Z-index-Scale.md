@@ -4,7 +4,9 @@ Usage:
 
 Initial increment levels should be in units `100` (unless negative). For example, `sage-z-index('raised', 100)` will output `1100`.
 
-If more granular adjustment is needed, the **smallest** increment should be a factor of `10` (`1110` and `1120`) **and not by `1`** (`1101` and `1102`). Negative increment values do not need to follow this pattern.
+If more granular adjustment is needed, the **smallest** increment should be a factor of `10` (`1110` and `1120`) **and not by `1`** (`1101` and `1102`).
+
+Negative increment values need not follow this pattern, and can be decremented as necessary.
 
 | key | value  | notes |
 |--------|--------|--------|
