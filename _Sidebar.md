@@ -9,6 +9,7 @@
 
 
 **Guidelines**
+* [Voice & Tone](https://github.com/Kajabi/sage/wiki/Voice-&-Tone)
 * [Code Conventions](https://github.com/Kajabi/sage/wiki/Code-Conventions)
 * [Accessibility](https://github.com/Kajabi/sage/wiki/Accessibility)
 * [Browser support](https://github.com/Kajabi/sage/wiki/Browser-support)
