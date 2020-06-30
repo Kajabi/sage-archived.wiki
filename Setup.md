@@ -1,20 +1,39 @@
-### Get Code
-Clone the repo to create a local version on your system.
+## Setup
+### Get the code
+Clone the repository to create a local version on your system:
 ```
 $ git clone https://github.com/Kajabi/sage.git
 ```
+
+### Install dependencies
+Next, you'll install the dependencies needed to run and develop with Sage. 
+
+First, install dependencies for Rails:
 ```
 $ bundle
 ```
-### Setup Local Development
-This repository has some features set up for local development. To run the application locally, first ensure you have Node.js installed for assistance with running scripts. Then:
-```
-npm install
-```
-...in order to install dependencies. This only needs to be run the first time, or after any changes are made to the package.json.
+We use yarn for package management. If you do not have yarn installed, [follow the steps in the Yarn documentation](https://yarnpkg.com/getting-started/install) before continuing.
 
-Afterwards, run the development rails environment and turn on live reloading with:
+Once yarn has been installed, we can install the packages needed for Sage with:
 ```
-npm start
+$ yarn install
 ```
+> **NOTE: The `yarn install` command should also be run following any changes made to `package.json`**
+
+
+## Database setup
+The final part of the setup is to create a database
+
+```
+$ rake db:setup
+```
+
+### Run the server
+
+To run Sage locally and view the documentation site:
+```
+$ yarn start
+```
+
+This will spin up a local server, along with live-reloading of CSS & JavaScript when changes are made. Navigate to `http://localhost:4000` in your browser.
 
