@@ -4,7 +4,7 @@
 * [Setup](https://github.com/Kajabi/sage/wiki/Setup)
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
-* [Code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
+* [Git/code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
 * [Local development In Kajabi-Products](https://github.com/Kajabi/sage/wiki/Local-development-with-Kajabi-Products)
 * [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
