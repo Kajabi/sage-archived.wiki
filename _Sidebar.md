@@ -6,7 +6,7 @@
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 * [Code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
 * [Local development In Kajabi-Products](https://github.com/Kajabi/sage/wiki/Local-development-with-Kajabi-Products)
-
+* [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
 **Guidelines**
 * [Voice & Tone](https://github.com/Kajabi/sage/wiki/Voice-&-Tone)
@@ -20,7 +20,6 @@
 * [Product language](https://github.com/Kajabi/sage/wiki/Product-language)
 * [Color Spaces/Profiles](https://github.com/Kajabi/sage/wiki/Color-Spaces-&-Profiles)
 * [Sharing In-progress Work](https://github.com/Kajabi/sage/wiki/Sharing-in-progress-work)
-* [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 * [Deprecation](https://github.com/Kajabi/sage/wiki/Deprecation)
 
 **Updates**
