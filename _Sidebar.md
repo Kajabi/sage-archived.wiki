@@ -5,7 +5,7 @@
 * [Installation](https://github.com/Kajabi/sage/wiki/Installation)
 * [Contributing](https://github.com/Kajabi/sage/wiki/Contributing)
 * [Git/code workflow](https://github.com/Kajabi/sage/wiki/Working-with-our-codebase)
-* [Local development In Kajabi-Products](https://github.com/Kajabi/sage/wiki/Local-development-with-Kajabi-Products)
+* [Local development In Kajabi-Products](https://github.com/Kajabi/sage#local-development-kajabi-products)
 * [Updating Sage version and integrating into Kajabi](https://github.com/Kajabi/sage/wiki/Updating-the-Sage-version-and-integrating-into-Kajabi)
 
 **Guidelines**
