@@ -1,4 +1,4 @@
-### 👉 **This will be deprecated in favor of a script within our repo soon.**
+### 👉 **NOTE: this documentation is out of date. Please see the [revised walkthrough in the Readme](https://github.com/Kajabi/sage#local-development-kajabi-products)**
 
 -----
 -----
