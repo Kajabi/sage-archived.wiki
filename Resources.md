@@ -20,3 +20,4 @@
 - [US Web Design System](https://designsystem.digital.gov)
 - [Mailchimp Pattern Lab](https://ux.mailchimp.com/patterns/color)
 - [Ant Design](https://ant.design/)
+- [Seeds](https://seeds.sproutsocial.com/)
