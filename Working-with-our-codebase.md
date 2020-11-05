@@ -3,27 +3,31 @@ We follow the rules and guidelines established in the [Kajabi Git and GitHub doc
 In general, the main points are:
 1. `master` is the primary development branch and source of truth.
 2. All work is performed in *new* feature branches off of `master`.
-3. Feature branches should follow the [established naming format](#branch-naming-conventions)
-4. Rebase  `master` onto your feature branch whenever possible. This will keep your branch current when it comes time to merge.
-5. Avoid using the GitHub merge button. 
+3. Feature branches should follow [Jira naming conventions](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/#ConnectJiraCloudtoGitHub-dvcscommitExampleofhowcommitinformationappearsinatrueproject) if a Jira issue has been assigned. Otherwise, use the [established naming format](#branch-naming-conventions)
+4. Rebase `master` onto your feature branch as development time extends. This will keep your branch current when it comes time to merge.
 
 ---
 
 NOTE: These instructions are intended for use from the command line (we recommend [iTerm](https://www.iterm2.com/)), though many of these flows can also be performed with a standalone GUI client such as [GitHub Desktop](https://desktop.github.com/), [SourceTree](https://www.sourcetreeapp.com/), or even with [certain code editors](https://code.visualstudio.com/), if necessary. We recommend using the command line before moving to a GUI, as there are nuances to certain commands that can be glossed over or confusing with a GUI — for example, rebasing.
 
-If you aren't comfortable with [git or some of these commands](https://try.github.io/), do not hesitate to ask others for assistance.
+If you aren't comfortable with [git or some of these commands](https://try.github.io/), don't hesitate to ask others for assistance!
 
 ## Creating branches
 Base your feature branch off of `master`.
 
 1. Check out `master`: `git checkout master`
 2. Make sure you have the latest changes from `master` with `git pull --rebase origin master`
-3. Create a new branch using the [branch naming convention](#branch-naming-conventions) noted below: `git checkout -b abc-1234_some_feature_description`
+3. Create a new branch using the [Jira branch naming conventions](#jira-branch-naming-conventions) if in Jira. This will auto-link associated branches and PRs in Jira. If a Jira issue is not available or does not apply, create the branch using the standard Kajabi [branch naming convention](#kajabi-branch-naming-conventions).
 
-### Branch naming conventions
-Branch names should follow the pattern `abc-1234_some_feature_description`, where:
+### Jira branch naming conventions
+[Branch names for Jira](https://support.atlassian.com/jira-cloud-administration/docs/integrate-with-github/#ConnectJiraCloudtoGitHub-dvcscommitExampleofhowcommitinformationappearsinatrueproject) follow the pattern `ISSUE-123_some_feature_description`, where:
+* `ISSUE-123`: the issue key/id, for example `SELL-300`
+* `some_feature_description`: a brief description of the update or feature
+
+### Kajabi branch naming conventions
+Standard Kajabi branch names follow the pattern `abc-1234_some_feature_description`, where:
 * `abc`: your initials
-* `1234`: the issue number for the feature on GitHub
+* `1234`: the issue number for the feature on GitHub (if applicable)
 * `some_feature_description`: a brief description of the update or feature
 
 ## Issues
