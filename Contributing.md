@@ -2,6 +2,9 @@
 
 Contributions to the Sage Design System are done by utilizing one of the many generators built to ensure that code is introduced in a simple and consistent way. Each generator will create the desired element and wire up all the necessary files to properly document it. 
 
+#### Paths
+All generators in the sage design system must be run from the `<root directory>/docs` folder.
+
 ### Tokens
 
 Design tokens are the visual design atoms of the design system — specifically, they are named entities that store visual design attributes. We use them in place of hard-coded values (such as hex values for color or pixel values for spacing) in order to maintain a scalable and consistent visual system for UI development.
@@ -46,8 +49,6 @@ Pages refer to the pages of the Sage Design System Gem. Before creating a new pa
 ```
 rails generate sage_page <MY_PAGE_NAME>
 ```
-
-*All generators in the sage design system are created in the top-level sage folder.
 
 ### Reviewing
 
